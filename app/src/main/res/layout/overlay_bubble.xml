@@ -9,8 +9,7 @@
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:gravity="center"
-        android:text="GTA
-MOD"
+        android:text="GTA\nMOD"
         android:textColor="#FFFFFF"
         android:textSize="11sp"
         android:textStyle="bold" />
