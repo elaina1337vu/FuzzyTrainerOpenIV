@@ -1,0 +1,2 @@
+-keep class com.fuzzy.traineropeniv.shizuku.** { *; }
+-keep class com.fuzzy.traineropeniv.data.** { *; }
