@@ -186,16 +186,13 @@ class MainActivity : AppCompatActivity() {
         lifecycleScope.launch {
             val parsed = Rpf7Archive.parseHeaderAndToc(rpfPath)
             val headerInfo = parsed.header?.let {
-                "Enkripsi: ${it.encryptionName}
-Total Entri: ${it.entryCount}"
+                "Enkripsi: ${it.encryptionName}\nTotal Entri: ${it.entryCount}"
             } ?: "Header tidak terbaca"
 
             if (parsed.error != null) {
                 AlertDialog.Builder(this@MainActivity)
                     .setTitle("RPF7 Inspector")
-                    .setMessage("$headerInfo
-
-${parsed.error}")
+                    .setMessage("$headerInfo\n\n${parsed.error}")
                     .setPositiveButton("Tutup", null)
                     .show()
                 return@launch
