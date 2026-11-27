@@ -96,8 +96,7 @@ object OpenIvManager {
             val xml = svc.readText(dlcListPath) ?: ""
             val itemTag = "<Item>dlcpacks:/$cleanDlc/</Item>"
             if (!xml.contains(itemTag, ignoreCase = true)) {
-                val updated = xml.replace("</Paths>", "    $itemTag
-</Paths>")
+                val updated = xml.replace("</Paths>", "    $itemTag\n</Paths>")
                 svc.writeText(dlcListPath, updated)
                 "dlclist.xml diperbarui otomatis."
             } else {
