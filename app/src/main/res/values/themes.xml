@@ -1,7 +1,0 @@
-<resources>
-    <style name="Theme.FuzzyTrainerOpenIV" parent="Theme.Material3.Dark.NoActionBar">
-        <item name="colorPrimary">#4CAF50</item>
-        <item name="colorSecondary">#03A9F4</item>
-        <item name="android:statusBarColor">#121212</item>
-    </style>
-</resources>
